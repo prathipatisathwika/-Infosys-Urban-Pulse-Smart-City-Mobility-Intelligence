@@ -75,6 +75,7 @@ The project is being developed incrementally across data preparation, modeling, 
 ## 👨‍💻 Author
 **PRATHIPATI SATHWIKA **
 BTech – Information Technology 
+
 **Areas of Interest:**
 Data Analytics • Business Intelligence •    ↓
 Relationship Mapping
@@ -152,6 +153,7 @@ The project is being developed incrementally across data preparation, modeling, 
 ## 👨‍💻 Author
 **Prathipati sathwika**
 BTech – Information Technology
+
 **Areas of Interest:**
 Data Analytics • Business Intelligence •   ↓
 Relationship Mapping
@@ -229,6 +231,7 @@ The project is being developed incrementally across data preparation, modeling, 
 ## 👨‍💻 Author
 **PRATHIPATI SATHWIKA**
 BTech – Information Technology
+
 **Areas of Interest:**
 Data Analytics • Business Intelligence • Junior Analyst • Artificial Intelligence • Machine Learning
 ---
